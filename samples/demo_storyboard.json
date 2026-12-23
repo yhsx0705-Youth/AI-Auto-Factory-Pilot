@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "title": "AI Agent 越用越乱？3 步划清工作边界",
+    "aspect_ratio": "9:16",
+    "fps": 30
+  },
+  "scenes": [
+    {
+      "id": "scene_01",
+      "template": "hook_title",
+      "narration": "为什么你越给 AI Agent 加工具，它干活反而越容易失控？",
+      "caption_lines": [
+        "AI Agent 越用越乱？",
+        "不是模型太笨，是没划边界"
+      ],
+      "audio_duration_ms": 3200,
+      "layout_boxes": [
+        {
+          "name": "title_banner",
+          "x": 80,
+          "y": 280,
+          "width": 780,
+          "height": 220
+        },
+        {
+          "name": "caption_box",
+          "x": 80,
+          "y": 1220,
+          "width": 780,
+          "height": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "template": "step_card",
+      "narration": "第一步，固定目录所有权。每个子任务只允许改动清单里的文件，绝不越界。",
+      "caption_lines": [
+        "第 1 步：锁定文件所有权",
+        "只改清单内文件，绝不越界"
+      ],
+      "audio_duration_ms": 4200,
+      "layout_boxes": [
+        {
+          "name": "step_header",
+          "x": 80,
+          "y": 260,
+          "width": 780,
+          "height": 140
+        },
+        {
+          "name": "visual_card",
+          "x": 80,
+          "y": 440,
+          "width": 780,
+          "height": 680
+        },
+        {
+          "name": "caption_box",
+          "x": 80,
+          "y": 1220,
+          "width": 780,
+          "height": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "template": "step_card",
+      "narration": "第二步，把输入输出写成硬契约。字段名、类型和校验规则先对齐，再让模型写代码。",
+      "caption_lines": [
+        "第 2 步：先对齐数据契约",
+        "字段规则定死，再动笔写代码"
+      ],
+      "audio_duration_ms": 4500,
+      "layout_boxes": [
+        {
+          "name": "step_header",
+          "x": 80,
+          "y": 260,
+          "width": 780,
+          "height": 140
+        },
+        {
+          "name": "schema_diagram",
+          "x": 80,
+          "y": 440,
+          "width": 780,
+          "height": 680
+        },
+        {
+          "name": "caption_box",
+          "x": 80,
+          "y": 1220,
+          "width": 780,
+          "height": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "template": "step_card",
+      "narration": "第三步，每一步都配自动化验收命令。跑不通就不合并，拒绝靠肉眼祈祷。",
+      "caption_lines": [
+        "第 3 步：配自动验收命令",
+        "自检不过不交付，稳准可控"
+      ],
+      "audio_duration_ms": 4000,
+      "layout_boxes": [
+        {
+          "name": "step_header",
+          "x": 80,
+          "y": 260,
+          "width": 780,
+          "height": 140
+        },
+        {
+          "name": "terminal_preview",
+          "x": 80,
+          "y": 440,
+          "width": 780,
+          "height": 680
+        },
+        {
+          "name": "caption_box",
+          "x": 80,
+          "y": 1220,
+          "width": 780,
+          "height": 200
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "template": "cta_summary",
+      "narration": "记住这三步：划清目录、锁定契约、自动自检。收藏起来，下个项目直接套用！",
+      "caption_lines": [
+        "划目录·定契约·自动自检",
+        "点赞收藏，下个项目直接用"
+      ],
+      "audio_duration_ms": 3500,
+      "layout_boxes": [
+        {
+          "name": "summary_checklist",
+          "x": 80,
+          "y": 320,
+          "width": 780,
+          "height": 760
+        },
+        {
+          "name": "caption_box",
+          "x": 80,
+          "y": 1220,
+          "width": 780,
+          "height": 200
+        }
+      ]
+    }
+  ]
+}

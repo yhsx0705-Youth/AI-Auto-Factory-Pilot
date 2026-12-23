@@ -1,0 +1,73 @@
+{
+  "project": "AI_Auto_Factory_Pilot",
+  "status": "running",
+  "max_attempts_per_batch": 3,
+  "batches": [
+    {
+      "id": "B1",
+      "assignee": "antigravity",
+      "title": "Audio-First 分镜契约与抖音 9:16 安全区计算模块",
+      "depends_on": [],
+      "owned_paths": ["src/storyboard.py", "samples/demo_storyboard.json"],
+      "status": "passed",
+      "attempts": 2,
+      "evidence": ["Verifier re-check PASS (582 frames, 5 scenes, valid=True, NaN/Inf rejected)"],
+      "last_error": null
+    },
+    {
+      "id": "B2",
+      "assignee": "antigravity",
+      "title": "长程批次状态机、并行互斥调度与 3 次失败熔断器",
+      "depends_on": [],
+      "owned_paths": ["src/state_runner.py", "tests/test_state_runner.py"],
+      "status": "passed",
+      "attempts": 1,
+      "evidence": ["python -m unittest tests/test_state_runner.py -v -> 8/8 OK"],
+      "last_error": null
+    },
+    {
+      "id": "B3",
+      "assignee": "antigravity",
+      "title": "集成测试与 CLI 联合验收入口",
+      "depends_on": ["B1", "B2"],
+      "owned_paths": ["tests/test_storyboard.py", "cli_demo.py"],
+      "status": "passed",
+      "attempts": 1,
+      "evidence": ["15/15 OK", "cli_demo.py exit 0"],
+      "last_error": null
+    },
+    {
+      "id": "B4",
+      "assignee": "antigravity",
+      "title": "20 秒 9:16 HyperFrames 视频渲染与视觉质检",
+      "depends_on": ["B1"],
+      "owned_paths": ["video_project/", "output_20s_agent_boundaries.mp4"],
+      "status": "passed",
+      "attempts": 1,
+      "evidence": ["hyperframes check --json 0 errors", "ffprobe 1080x1920 30fps 20.000s h264+aac 3.3MB"],
+      "last_error": null
+    },
+    {
+      "id": "B5",
+      "assignee": "codex",
+      "title": "Storyboard -> HyperFrames 编译器与单测",
+      "depends_on": ["B1", "B4"],
+      "owned_paths": ["src/hf_compiler.py", "tests/test_hf_compiler.py", ".ai_run/outbox/codex_B5_done.md"],
+      "status": "running",
+      "attempts": 1,
+      "evidence": [],
+      "last_error": null
+    },
+    {
+      "id": "B6",
+      "assignee": "workbuddy",
+      "title": "运营发布卡片与 Excel 兼容 CSV 台账归档",
+      "depends_on": ["B4"],
+      "owned_paths": ["deliverables/", ".ai_run/outbox/workbuddy_B6_done.md"],
+      "status": "running",
+      "attempts": 1,
+      "evidence": [],
+      "last_error": null
+    }
+  ]
+}
